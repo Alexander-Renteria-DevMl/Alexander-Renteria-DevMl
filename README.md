@@ -1,92 +1,115 @@
-<!-- MAIN HERO HEADER WITH GITSKINS -->
+<div align="center">
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · alexander-renteria-devml</sub></p>
+<h1>Daniel Alexander Renteria Pino</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Computer Science Engineer | Python Developer | Machine Learning Engineer | Cybersecurity Researcher JR | Founder &amp; Technical Leader @AON26</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Medellin</sub></p>
+<p><a href="https://github.com/alexander-renteria-devml">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/183791929?u=d772f784196a6e55daf21027242584c7750cbc38&amp;v=4" width="180" alt="Daniel Alexander Renteria Pino GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · TypeScript · Python</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>12 repositories · 1 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>21 contributions · 10 active days</p></td>
+</tr>
+</table>
+
+<p><sub>Computer Science Engineer | Python Developer | Machine Learning Engineer | Cybersecurity Researcher JR | Founder &amp; Technical Leader @AON26</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>12</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>21</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=Alexander-Renteria-DevMl&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2FAlexander-Renteria-DevMl&v=showcase-hero-1" alt="Alexander Rentería Hero Visual" width="100%" />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=alexander-renteria-devml"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=alexander-renteria-devml&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183791929%3Fu%3Dd772f784196a6e55daf21027242584c7750cbc38%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=alexander-renteria-devml&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183791929%3Fu%3Dd772f784196a6e55daf21027242584c7750cbc38%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Daniel Alexander Renteria Pino GitHub proof metrics" />
+</picture></a>
 </p>
 
-<!-- QUICK ACCESS BUTTONS AND LINKS -->
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=alexander-renteria-devml&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183791929%3Fu%3Dd772f784196a6e55daf21027242584c7750cbc38%26v%3D4&repos=alexander-renteria-devml%2FData_science_Netflix%2Calexander-renteria-devml%2FScript-SelfDefense%2Calexander-renteria-devml%2FHyphelp%2Calexander-renteria-devml%2FRapidBet&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=alexander-renteria-devml&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183791929%3Fu%3Dd772f784196a6e55daf21027242584c7750cbc38%26v%3D4&repos=alexander-renteria-devml%2FData_science_Netflix%2Calexander-renteria-devml%2FScript-SelfDefense%2Calexander-renteria-devml%2FHyphelp%2Calexander-renteria-devml%2FRapidBet&v=recruiter-projects-1&mode=dark" width="100%" alt="Daniel Alexander Renteria Pino selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Alexander-Renteria-DevMl/Data_science_Netflix">Data_science_Netflix</a></h3>
+<p>En este Proyecto puse a pruebas mis habilidades como data_Science utilizando base de datos de netflix</p>
+<p><sub>Jupyter Notebook · ⭐ 1 · 🍴 0</sub></p>
+<p><a href="https://github.com/Alexander-Renteria-DevMl/Data_science_Netflix">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/Alexander-Renteria-DevMl/Script-SelfDefense">Script-SelfDefense</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Alexander-Renteria-DevMl/Hyphelp">Hyphelp</a></h3><p>Hyphelp es una capa de memoria empresarial agnóstica de IA que unifica repositorios, tickets y chats en Ingeniería, detectando documentación obsoleta</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Alexander-Renteria-DevMl/RapidBet">RapidBet</a></h3><p>microservice-based betting engine prototype designed to handle real-time sports data with 30-minute event cycles. The project focuses on solving the t</p><p><sub>Open source · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
 <p align="center">
-  <a href="https://alexander-renteria-devml.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-Alexander--Rentería-00ff66?style=for-the-badge&logo=react&logoColor=black" alt="Portfolio" />
-  </a>
-  <a href="mailto:DaniAlexander.dev@gmail.com">
-    <img src="https://img.shields.io/badge/✉️_Contact-DaniAlexander.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/Alexander-Renteria-DevMl">
-    <img src="https://img.shields.io/badge/💻_GitHub-Alexander--Renteria--DevMl-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=alexander-renteria-devml&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183791929%3Fu%3Dd772f784196a6e55daf21027242584c7750cbc38%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=alexander-renteria-devml&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183791929%3Fu%3Dd772f784196a6e55daf21027242584c7750cbc38%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Daniel Alexander Renteria Pino technology stack" />
+</picture>
 </p>
 
----
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>78% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>20% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>1% of public code</sub></td>
+</tr>
+</table>
 
- ## Hi there👋
- ## Computer Science Engineer | Cybersecurity Engineer  | Python Developer 
+<h2>Consistency signal</h2>
 
----
-
-## 🧠 About Me
-I am a Computer Science Engineer focused on backend development. My primary areas of interest are AI Engineering—where I apply my knowledge of data science and machine learning—and Cybersecurity, where I leverage my background in backend engineering, CTI, and ethical hacking to support vulnerability research and triage.
-
-I view artificial intelligence as an essential driver for streamling processes, provided it is applied responsibly, with context, and under proper governance to align with project goals.
-
-As an active volunteer in AI and cybersecurity research labs, I work at the intersection of both fields to optimize security data analysis using AI techniques. In these environments, I actively contribute to project conceptualization and execution.
-
-Currently, I'm deepening my expertise in:
-* 🔐 **DevSecOps** — Embedding security controls (SAST/DAST, CI/CD) into the core development lifecycle.
-
----
-
-## 🛠️ Languages, Tools & Environments
-
-| Category | Technologies |
-| :--- | :--- |
-| **Programming Languages** | Python, Java, Bash/Shell, SQL |
-| **Machine Learning & Data** | PyTorch, TensorFlow, Scikit-Learn, Pandas, NumPy |
-| **DevOps & Cloud** | Docker, Kubernetes, Git, GitHub Actions, Linux ,Windows , Azure , AWS |
-| **Security & Forensics** | Wireshark, Metasploit, Nmap, Burp Suite |
-| **Environments & Tools** | Jupyter Notebook, VS Code, Linux CLI |
-
----
-
-## 📌 Featured Projects
-### WEB & CYBERSECURITY & PYTHON & SCRIPTING
-* **[ARMY OF NIX ](https://army-of-nix-gja2.vercel.app/)** — *Our mission, under the banner "Bug Bounty Legion," is clear: to identify and mitigate vulnerabilities before they can be exploited by malicious actors—through self-taught, empirical research. If you would like more information about our services, please feel free to reach out via this channel.*
-### 🐍 Python
-* **[Project Name 1](https://github.com/Alexander-Renteria-DevMl)** — *Brief description of your Python automation script, security tool, or API server.*
-* **[Project Name 2](https://github.com/Alexander-Renteria-DevMl)** — *Brief description of data manipulation, backend utility, or system tool.*
-
-### ☕ Java
-* **[Project Name 1](https://github.com/Alexander-Renteria-DevMl)** — *Brief description of Object-Oriented application, Spring Boot microservice, or desktop architecture.*
-* **[Project Name 2](https://github.com/Alexander-Renteria-DevMl)** — *Brief description of data structure implementations or backend systems.*
-
-### 🤖 Machine Learning
-* **[Project Name 1](https://github.com/Alexander-Renteria-DevMl)** — *Brief description of predictive model, computer vision pipeline, or threat detection ML model.*
-* **[Project Name 2](https://github.com/Alexander-Renteria-DevMl)** — *Brief description of data preprocessing, feature engineering, and evaluation results.*
-
----
-
-## 🚀 Goals
-My goal is to become a **Professional DevSecOps Engineer**, leveraging AI for threat detection and automated defense. I am open to **collaborations, research projects, and international opportunities** in:
-* 🧠 Machine Learning & MLOps
-* 🛡️ Cybersecurity & Threat Intelligence
-* ☁️ Cloud & Infrastructure Automation (IaC)
-
----
-
-## ⚙️ Right Now
-I'm the **Technical Leader at Army of Nix**, a group dedicated to cyber intelligence, tactical telemetry, and information security education. Operating as an open technology laboratory, our mission is digital protection and security democratization.
-
----
-
-<!-- SYSTEM OVERVIEW AND STATS -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/system-scan?username=Alexander-Renteria-DevMl&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2FAlexander-Renteria-DevMl&v=showcase-system-scan-2" alt="Alexander Rentería System Scan" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=alexander-renteria-devml&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183791929%3Fu%3Dd772f784196a6e55daf21027242584c7750cbc38%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=alexander-renteria-devml&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183791929%3Fu%3Dd772f784196a6e55daf21027242584c7750cbc38%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Daniel Alexander Renteria Pino contribution activity" />
+</picture>
 </p>
 
----
+<hr />
 
-## ⚡ Fun Facts
-* ♟️ I love **playing chess** — it keeps my strategic and analytical mindset sharp.
-* 🧩 Passionate about **reverse engineering** and malware analysis.
-* 📚 Continuous learner, always curious about emerging tech.
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/alexander-renteria-devml">GitHub</a></td>
+</tr>
+</table>
 
-> *"Curiosity drives innovation — and innovation builds the future."* 🚀
+<p align="center"><sub>Daniel Alexander Renteria Pino · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=alexander-renteria-devml">GitSkins</a></sub></p>
