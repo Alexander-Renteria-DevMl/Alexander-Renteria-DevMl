@@ -5,8 +5,9 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · alexander-renteria-devml</sub></p>
 <h1>Daniel Alexander Renteria Pino</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Computer Science Engineer | Python Developer | Machine Learning Engineer | Cybersecurity Researcher JR | Founder &amp; Technical Leader @AON26</p>
+<h2>Computer Science Engineer & Machine Learning Engineer | Cybersecurity Researcher JR | Python Developer |</h2>
+<p>Driven Computer Science Engineer and AI Software Engineer with strong expertise in Python, RESTful API
+integrations, and practical implementation of Large Language Models (LLMs) and RAG architectures.  | Founder &amp; Technical Leader @AON26</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Medellin</sub></p>
 <p><a href="https://github.com/alexander-renteria-devml">GitHub</a></p>
